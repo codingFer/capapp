@@ -25,3 +25,28 @@ Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To u
 ## Further help
 
 To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+
+
+- https://www.youtube.com/watch?v=eL5YJVgFF4U
+
+# Crear proyecto Angular
+ng new capApp
+
+# Entrar en el directorio del proyecto
+cd capApp
+
+# Instalar Capacitor Core
+npm install @capacitor/core @capacitor/cli
+
+# Inicializar Capacitor en el proyecto
+npx cap init capApp com.example.capapp
+
+# Generar componente de ejemplo
+ng generate component components/home
+
+# Construir proyecto para producción
+ng build --prod
+
+# Agregar plataforma Android
+npm install @capacitor/android
+npx cap add android
