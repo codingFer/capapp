@@ -50,3 +50,9 @@ ng build --prod
 # Agregar plataforma Android
 npm install @capacitor/android
 npx cap add android
+
+# sync plataforma Android, copia los assets y actualiza los plugins y configura el archivo capacitor.config.ts
+npx cap sync
+
+# copy del dist plataforma Android, para mover el codigo de config y assets
+npx cap copy

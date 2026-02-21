@@ -1,1 +1,17 @@
 <p>Hola mundo!</p>
+<p>Hola mundo2!</p>
+
+<button (click)="takePicture()">Foto</button>
+<button (click)="getCurrentPosition()">Position</button>
+<button (click)="setStatusBarStyleDark()">change dark</button>
+<button (click)="setStatusBarStyleLight()">change Light</button>
+<button (click)="setStatusBackgroundColor()">change background orange</button>
+
+<pre>
+  {{position | json}}
+</pre>
+<pre>
+  {{position}}
+</pre>
+
+<img height="200px" width="200px" [src]="imgURL"/>
